@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Fondo que se acopla */
+    background: url('assets/bg.png') no-repeat center center fixed;
+    background-size: cover;
+    font-family: Arial, sans-serif; /* Fuente simple y clara */
+}
+
+.calculadora {
+    position: relative;
+    background: rgba(20, 20, 20, 0.95); /* Negro casi total */
+    border: 3px solid #32cd32; /* Verde lima */
+    box-shadow: 0 0 20px rgba(50, 205, 50, 0.4);
+    border-radius: 15px;
+    padding: 30px;
+    width: 90%;
+    max-width: 650px;
+    color: white;
+    text-align: center;
+}
+
+h1 { color: #32cd32; font-size: 1.4rem; margin-bottom: 25px; }
+
+.contenedor-campos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.seccion {
+    background: #2a2a2a;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+h3 { font-size: 0.75rem; color: #aaa; margin-bottom: 10px; }
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 5px 0;
+    background: #000;
+    border: 1px solid #444;
+    color: #32cd32;
+    border-radius: 5px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+input:focus { border-color: #32cd32; outline: none; }
+
+.flecha { font-size: 1.5rem; color: #32cd32; }
+
+.resultado {
+    margin-top: 25px;
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px dashed #32cd32;
+}
+
+.cuadro-comando {
+    background: #000;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+code { color: #32cd32; font-family: monospace; font-size: 1.1rem; }
+
+.boton-copiar {
+    background: #32cd32;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-copiar:hover { background: #28a428; transform: scale(1.05); }
+
+/* Bloques */
+.bloque { width: 50px; position: absolute; }
+.bloque-ow { top: -25px; left: -25px; }
+.bloque-n { bottom: -25px; right: -25px; }
+
+.firma { position: absolute; bottom: 10px; left: 15px; font-size: 0.7rem; color: #555; }

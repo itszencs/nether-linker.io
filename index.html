@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Portales | itszencs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculadora">
+        <img src="assets/1.png" class="bloque bloque-ow">
+        <img src="assets/2.png" class="bloque bloque-n">
+
+        <h1>CALCULADORA DE PORTALES</h1>
+
+        <div class="contenedor-campos">
+            <div class="seccion">
+                <h3>OVERWORLD (Mundo Normal)</h3>
+                <input type="number" id="ow-x" placeholder="Coordenada X">
+                <input type="number" id="ow-z" placeholder="Coordenada Z">
+            </div>
+
+            <div class="flecha">⇆</div>
+
+            <div class="seccion">
+                <h3>NETHER (Inframundo)</h3>
+                <input type="number" id="n-x" placeholder="Coordenada X">
+                <input type="number" id="n-z" placeholder="Coordenada Z">
+            </div>
+        </div>
+
+        <div class="resultado">
+            <p>Altura (Y): <input type="number" id="y-coord" value="64" style="width: 60px;"></p>
+            <div class="cuadro-comando">
+                <code id="comando">/tp @s 0 64 0</code>
+            </div>
+            <button onclick="copiar()" class="boton-copiar">COPIAR COMANDO</button>
+        </div>
+
+        <div class="firma">dev:itszencs</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
